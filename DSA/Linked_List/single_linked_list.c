@@ -129,6 +129,30 @@ void deletion(node **head, int pos)
     }
 }
 
+node *reverse (struct node *head){
+    struct node *l , *q , *n ;
+
+    if(head == NULL)
+        return NULL;
+
+    l = NULL;
+    q = head;
+    n = q->next;
+
+
+    while(q->next!=NULL){
+        q->next = l;
+        l = q;
+        q = n;
+        n = q->next;
+    }
+
+    q->next = l;
+    return q;
+}
+
+
+
 int main()
 {
     int n, choice, pos, data;
@@ -141,7 +165,8 @@ int main()
         printf("\n2.Traversing");
         printf("\n3.Insertion");
         printf("\n4.Deletion");
-        printf("\n5.Exit");
+        printf("\n5.Reverse");
+        printf("\n6.Exit");
 
         printf("\nEnter your choice: ");
         scanf("%d",&choice);
@@ -180,6 +205,10 @@ int main()
             break;
 
         case 5:
+            head = reverse(head);
+            break;
+
+        case 6:
            printf("Exiting the program");         
            exit(0);
         
