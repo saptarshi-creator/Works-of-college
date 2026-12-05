@@ -156,7 +156,7 @@ node *reverse (struct node *head){
 int main()
 {
     int n, choice, pos, data;
-    node *head;
+    node *head = NULL;
 
     while(1)
     {
