@@ -1,99 +1,119 @@
 # 🎓 Works-of-college
 
-A collection of my college assignments, programming practice, Data Structures and Algorithms implementations, experiments, and projects.
+A collection of my college programming assignments, Data Structures and Algorithms implementations, practice programs, experiments, and personal projects.
 
-This repository documents my programming journey as I learn, practice, experiment, and build projects using different programming languages and technologies.
+This repository documents my programming journey as I learn, practice, and build projects using different programming languages and technologies.
 
-## 📂 Repository Contents
+## 📂 Contents
 
-The repository contains programs and projects related to:
+This repository contains programs and projects related to:
 
-- 💻 Programming Fundamentals
-- 🧠 Data Structures & Algorithms
-- 📝 College Assignments
-- 🧪 Programming Experiments
-- 🚀 Personal Projects
-- 🎨 Creative & Interactive Programs
+### 💻 Programming
 
-More programs, categories, and projects will be added as I continue learning.
-
-## 💻 Programming Languages
-
-The repository may contain programs written in different languages, including:
-
-- C
+- C Programming
 - Python
 - JavaScript
-- Java
-- And other languages as I continue learning
+- Programming fundamentals
+- Problem-solving
+- Practice programs
 
-## 🧠 Data Structures & Algorithms
-
-Some of the concepts practiced in this repository include:
+### 🧠 Data Structures & Algorithms
 
 - Linked Lists
-- Loops and Functions
+- Loops and functions
 - Pointers
-- Dynamic Memory Allocation
+- Dynamic memory allocation
 - Algorithms
-- Problem Solving
-- Data Structures
-- DSA Implementations
+- DSA practice and implementations
 
-## 🎨 Experiments & Projects
+### 🎨 Programming Experiments
 
-Along with college assignments and DSA programs, this repository may also contain experimental and creative projects such as:
+The repository may also contain creative and experimental programs such as:
 
 - Animations
 - Graphical programs
-- Interactive programs
-- Small applications
-- Programming experiments
-- Personal projects
+- Interactive experiments
+- Small programming projects
 
+More categories and projects will be added as I continue learning.
+
+## 📚 Topics Covered
+
+- Programming Fundamentals
+- C
+- Python
+- JavaScript
+- Data Structures
+- Algorithms
+- DSA
+- Problem Solving
+- Object-Oriented Programming
+- Pointers
+- Functions
+- Loops
+- Dynamic Memory Allocation
+- File Handling
+- Programming Experiments
+
+## 📁 Repository Structure
+
+The repository will continue to grow as new programs and projects are added.
+
+```text
+Works-of-college/
+│
+├── C-Programs/
+├── Python-Programs/
+├── JavaScript/
+├── DSA/
+├── Projects/
+├── Experiments/
+│
+└── README.md
+```
+
+> The actual folder structure may change as the repository grows.
 
 ## 🎯 Purpose
 
-This repository represents my programming journey throughout college.
+This repository is a collection of my work throughout my college programming journey.
 
 It is used for:
 
 - College assignments
-- Learning programming fundamentals
-- Practicing Data Structures and Algorithms
-- Improving problem-solving skills
-- Experimenting with new ideas
+- DSA practice
+- Learning programming languages
+- Practicing problem-solving
 - Building small projects
-- Exploring different programming languages
-- Documenting my progress
+- Experimenting with new ideas
+- Documenting my progress as a programmer
 
-## 🚀 Future Plans
+New programs, experiments, and projects will be added over time.
 
-This repository will continue to grow as I learn and build more.
+## 🛠️ Technologies
 
-Future additions may include:
-
-- More C programs
-- Python programs and projects
-- JavaScript experiments
-- Java programs
-- More DSA implementations
-- College assignments
-- Larger personal projects
-- Creative programming experiments
-- New programming languages and technologies
-
-## 🛠️ Tools & Technologies
-
-Depending on the project, this repository may use:
+This repository may contain projects using different languages and technologies, including:
 
 - C
 - Python
 - JavaScript
-- Java
 - Git
 - GitHub
-- VS Code
+- And more as I continue learning
+
+## 🚀 Future Plans
+
+This repository will continue to evolve with my learning journey.
+
+I plan to add:
+
+- More college assignments
+- More DSA implementations
+- Python projects
+- JavaScript experiments
+- New programming languages
+- Larger personal projects
+- New experiments and ideas
 
 ## 👨‍💻 Author
 
