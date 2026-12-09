@@ -29,7 +29,7 @@ int main(){
     c_node *newnode, *last = NULL;
     int n, i;
 
-    printf("\nEnter the number of nodes: \n");
+    printf("\nEnter the number of nodes: ");
     scanf("%d", &n);
 
     if(n < 0){
@@ -61,7 +61,7 @@ int main(){
         }
     }
 
-    printf("\nCircular linked list:\n");
+    printf("\nCircular linked list: ");
     count_node(head);
 
     return 0;
